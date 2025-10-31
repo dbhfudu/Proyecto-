@@ -1,0 +1,37 @@
+
+.tabla-estilo {
+  border-collapse: collapse;
+  width: 80%;
+  margin-top: 20px;
+  background-color: rgb(255, 242, 255);
+}
+
+.tabla-estilo, .tabla-estilo th, .tabla-estilo td {
+  border: 1px solid #000000;
+  padding: 10px;
+  text-align: left;
+}
+.dedicatoria-container {
+  background-color: #f4f6f8; /* gris claro, formal */
+  border-left: 6px solid #5BC0BE; /* línea azul oscuro elegante */
+  border-radius: 6px;
+  padding: 30px 40px;
+  margin: 50px auto;
+  max-width: 900px;
+  font-family: "Georgia", "Times New Roman", serif;
+  color: #222;
+  text-align: justify;
+  line-height: 1.8;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); /* sombra sutil */
+}
+
+.dedicatoria-container h2 {
+  text-align: center;
+  color: #0b2c3d;
+  margin-bottom: 20px;
+  font-size: 1.6rem;
+  text-transform: uppercase;
+  border-bottom: 2px solid #0b2c3d;
+  display: inline-block;
+  padding-bottom: 5px;
+}
